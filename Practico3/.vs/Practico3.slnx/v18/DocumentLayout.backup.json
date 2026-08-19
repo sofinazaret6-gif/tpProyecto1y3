@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sofia\\source\\repos\\Practico3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|c:\\users\\sofia\\source\\repos\\practico3\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|c:\\users\\sofia\\source\\repos\\practico3\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|c:\\users\\sofia\\source\\repos\\practico3\\mdiparent1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|solutionrelative:mdiparent1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|c:\\users\\sofia\\source\\repos\\practico3\\mdiparent1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{085A6997-2446-2CFA-F763-B138E1E5544F}|Practico3.vbproj|solutionrelative:mdiparent1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\sofia\\source\\repos\\Practico3\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\sofia\\source\\repos\\Practico3\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-15T05:33:57.207Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MDIParent1.vb",
+              "DocumentMoniker": "C:\\Users\\sofia\\source\\repos\\Practico3\\MDIParent1.vb",
+              "RelativeDocumentMoniker": "MDIParent1.vb",
+              "ToolTip": "C:\\Users\\sofia\\source\\repos\\Practico3\\MDIParent1.vb",
+              "RelativeToolTip": "MDIParent1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-16T23:19:05.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MDIParent1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\sofia\\source\\repos\\Practico3\\MDIParent1.vb",
+              "RelativeDocumentMoniker": "MDIParent1.vb",
+              "ToolTip": "C:\\Users\\sofia\\source\\repos\\Practico3\\MDIParent1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "MDIParent1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-16T23:12:21.075Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\sofia\\source\\repos\\Practico3\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\sofia\\source\\repos\\Practico3\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-15T03:08:07.789Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
